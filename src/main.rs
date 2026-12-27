@@ -7,6 +7,7 @@ pub mod beginner;
 pub fn main() {
     //songs
     write_tab(&songs::scarborough_fair::new_tab(), "tabs/songs/scarborough_fair.ron");
+    write_tab(&songs::vincent::new_tab(), "tabs/songs/vincent.ron");
     //classical
     write_tab(&classical::canon_in_d::new_tab(), "tabs/classical/canon_in_d.ron");
     //beginner
