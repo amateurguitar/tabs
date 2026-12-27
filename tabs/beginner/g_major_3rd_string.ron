@@ -10,16 +10,16 @@
         tempo: Bpm(60),
     ),
     tracks: [
-        (
+        /*[0]*/ (
             id: "chord",
             kind: Chord,
             entries: [
-                Extra(
+                /*[0]*/ Extra(
                     "dsl::context::duration",
                     "_1",
-                ),// [0]
-                Mark("1"),// [1]
-                Core(Chord(
+                ),
+                /*[1]*/ Mark("1"),
+                /*[2]*/ Core(Chord(
                     (
                         root: Do,
                         intervals: Dyad(Unison),
@@ -28,12 +28,12 @@
                     Simple(Whole),
                 )),
             ],
-        ),// [0]
-        (
+        ),
+        /*[1]*/ (
             id: "guitar",
             kind: Guitar,
             entries: [
-                Fretted6(Fretboard((
+                /*[0]*/ Fretted6(Fretboard((
                     total_fret_num: 20,
                     string_notes: (
                         (52),
@@ -44,13 +44,13 @@
                         (28),
                     ),
                     capo: 0,
-                ))),// [0]
-                Extra(
+                ))),
+                /*[1]*/ Extra(
                     "dsl::context::duration",
                     "_1",
-                ),// [1]
-                Mark("1"),// [2]
-                Fretted6(Shape(
+                ),
+                /*[2]*/ Mark("1"),
+                /*[3]*/ Fretted6(Shape(
                     (
                         barre: None,
                         frets: (
@@ -71,13 +71,13 @@
                         ),
                     ),
                     Simple(Whole),
-                )),// [3]
-                Extra(
+                )),
+                /*[4]*/ Extra(
                     "dsl::context::duration",
                     "_1_8",
-                ),// [4]
-                Mark("a:1"),// [5]
-                Fretted6(Pick(
+                ),
+                /*[5]*/ Mark("a:1"),
+                /*[6]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -86,8 +86,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [6]
-                Fretted6(Pick(
+                )),
+                /*[7]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -96,8 +96,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [7]
-                Fretted6(Pick(
+                )),
+                /*[8]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -106,8 +106,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [8]
-                Fretted6(Pick(
+                )),
+                /*[9]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -116,8 +116,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [9]
-                Fretted6(Pick(
+                )),
+                /*[10]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -126,8 +126,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [10]
-                Fretted6(Pick(
+                )),
+                /*[11]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -136,8 +136,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [11]
-                Fretted6(Pick(
+                )),
+                /*[12]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -146,8 +146,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [12]
-                Fretted6(Pick(
+                )),
+                /*[13]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -156,10 +156,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [13]
-                Mark("|"),// [14]
-                Mark("a:2"),// [15]
-                Fretted6(Pick(
+                )),
+                /*[14]*/ Mark("|"),
+                /*[15]*/ Mark("a:2"),
+                /*[16]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -168,8 +168,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [16]
-                Fretted6(Pick(
+                )),
+                /*[17]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -178,8 +178,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [17]
-                Fretted6(Pick(
+                )),
+                /*[18]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -188,8 +188,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [18]
-                Fretted6(Pick(
+                )),
+                /*[19]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -198,8 +198,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [19]
-                Fretted6(Pick(
+                )),
+                /*[20]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -208,8 +208,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [20]
-                Fretted6(Pick(
+                )),
+                /*[21]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -218,8 +218,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [21]
-                Fretted6(Pick(
+                )),
+                /*[22]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -228,8 +228,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [22]
-                Fretted6(Pick(
+                )),
+                /*[23]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -238,10 +238,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [23]
-                Mark("|"),// [24]
-                Mark("b:1"),// [25]
-                Fretted6(Pick(
+                )),
+                /*[24]*/ Mark("|"),
+                /*[25]*/ Mark("b:1"),
+                /*[26]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -250,8 +250,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [26]
-                Fretted6(Pick(
+                )),
+                /*[27]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -260,8 +260,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [27]
-                Fretted6(Pick(
+                )),
+                /*[28]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -270,8 +270,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [28]
-                Fretted6(Pick(
+                )),
+                /*[29]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -280,8 +280,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [29]
-                Fretted6(Pick(
+                )),
+                /*[30]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -290,8 +290,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [30]
-                Fretted6(Pick(
+                )),
+                /*[31]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -300,8 +300,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [31]
-                Fretted6(Pick(
+                )),
+                /*[32]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -310,8 +310,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [32]
-                Fretted6(Pick(
+                )),
+                /*[33]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -320,10 +320,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [33]
-                Mark("|"),// [34]
-                Mark("b:2"),// [35]
-                Fretted6(Pick(
+                )),
+                /*[34]*/ Mark("|"),
+                /*[35]*/ Mark("b:2"),
+                /*[36]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -332,8 +332,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [36]
-                Fretted6(Pick(
+                )),
+                /*[37]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -342,8 +342,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [37]
-                Fretted6(Pick(
+                )),
+                /*[38]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -352,8 +352,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [38]
-                Fretted6(Pick(
+                )),
+                /*[39]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -362,8 +362,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [39]
-                Fretted6(Pick(
+                )),
+                /*[40]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -372,8 +372,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [40]
-                Fretted6(Pick(
+                )),
+                /*[41]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -382,8 +382,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [41]
-                Fretted6(Pick(
+                )),
+                /*[42]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -392,8 +392,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [42]
-                Fretted6(Pick(
+                )),
+                /*[43]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -402,10 +402,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [43]
-                Mark("|"),// [44]
-                Mark("b:3"),// [45]
-                Fretted6(Pick(
+                )),
+                /*[44]*/ Mark("|"),
+                /*[45]*/ Mark("b:3"),
+                /*[46]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -414,8 +414,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [46]
-                Fretted6(Pick(
+                )),
+                /*[47]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -424,8 +424,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [47]
-                Fretted6(Pick(
+                )),
+                /*[48]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -434,8 +434,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [48]
-                Fretted6(Pick(
+                )),
+                /*[49]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -444,8 +444,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [49]
-                Fretted6(Pick(
+                )),
+                /*[50]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -454,8 +454,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [50]
-                Fretted6(Pick(
+                )),
+                /*[51]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -464,8 +464,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [51]
-                Fretted6(Pick(
+                )),
+                /*[52]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -474,8 +474,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [52]
-                Fretted6(Pick(
+                )),
+                /*[53]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -484,10 +484,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [53]
-                Mark("|"),// [54]
-                Mark("b:4"),// [55]
-                Fretted6(Pick(
+                )),
+                /*[54]*/ Mark("|"),
+                /*[55]*/ Mark("b:4"),
+                /*[56]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -496,8 +496,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [56]
-                Fretted6(Pick(
+                )),
+                /*[57]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -506,8 +506,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [57]
-                Fretted6(Pick(
+                )),
+                /*[58]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -516,8 +516,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [58]
-                Fretted6(Pick(
+                )),
+                /*[59]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -526,8 +526,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [59]
-                Fretted6(Pick(
+                )),
+                /*[60]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -536,8 +536,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [60]
-                Fretted6(Pick(
+                )),
+                /*[61]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -546,8 +546,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [61]
-                Fretted6(Pick(
+                )),
+                /*[62]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -556,8 +556,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [62]
-                Fretted6(Pick(
+                )),
+                /*[63]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -566,10 +566,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [63]
-                Mark("|"),// [64]
-                Mark("c:1"),// [65]
-                Fretted6(Pick(
+                )),
+                /*[64]*/ Mark("|"),
+                /*[65]*/ Mark("c:1"),
+                /*[66]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -578,8 +578,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [66]
-                Fretted6(Pick(
+                )),
+                /*[67]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -588,8 +588,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [67]
-                Fretted6(Pick(
+                )),
+                /*[68]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -598,8 +598,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [68]
-                Fretted6(Pick(
+                )),
+                /*[69]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -608,8 +608,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [69]
-                Fretted6(Pick(
+                )),
+                /*[70]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -618,8 +618,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [70]
-                Fretted6(Pick(
+                )),
+                /*[71]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -628,8 +628,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [71]
-                Fretted6(Pick(
+                )),
+                /*[72]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -638,8 +638,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [72]
-                Fretted6(Pick(
+                )),
+                /*[73]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -648,10 +648,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [73]
-                Mark("|"),// [74]
-                Mark("c:2"),// [75]
-                Fretted6(Pick(
+                )),
+                /*[74]*/ Mark("|"),
+                /*[75]*/ Mark("c:2"),
+                /*[76]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -660,8 +660,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [76]
-                Fretted6(Pick(
+                )),
+                /*[77]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -670,8 +670,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [77]
-                Fretted6(Pick(
+                )),
+                /*[78]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -680,8 +680,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [78]
-                Fretted6(Pick(
+                )),
+                /*[79]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -690,8 +690,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [79]
-                Fretted6(Pick(
+                )),
+                /*[80]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -700,8 +700,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [80]
-                Fretted6(Pick(
+                )),
+                /*[81]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -710,8 +710,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [81]
-                Fretted6(Pick(
+                )),
+                /*[82]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -720,8 +720,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [82]
-                Fretted6(Pick(
+                )),
+                /*[83]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -730,10 +730,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [83]
-                Mark("|"),// [84]
-                Mark("c:3"),// [85]
-                Fretted6(Pick(
+                )),
+                /*[84]*/ Mark("|"),
+                /*[85]*/ Mark("c:3"),
+                /*[86]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -742,8 +742,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [86]
-                Fretted6(Pick(
+                )),
+                /*[87]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -752,8 +752,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [87]
-                Fretted6(Pick(
+                )),
+                /*[88]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -762,8 +762,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [88]
-                Fretted6(Pick(
+                )),
+                /*[89]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -772,8 +772,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [89]
-                Fretted6(Pick(
+                )),
+                /*[90]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -782,8 +782,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [90]
-                Fretted6(Pick(
+                )),
+                /*[91]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -792,8 +792,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [91]
-                Fretted6(Pick(
+                )),
+                /*[92]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -802,8 +802,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [92]
-                Fretted6(Pick(
+                )),
+                /*[93]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -812,10 +812,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [93]
-                Mark("|"),// [94]
-                Mark("d:1"),// [95]
-                Fretted6(Pick(
+                )),
+                /*[94]*/ Mark("|"),
+                /*[95]*/ Mark("d:1"),
+                /*[96]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -824,8 +824,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [96]
-                Fretted6(Pick(
+                )),
+                /*[97]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -834,8 +834,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [97]
-                Fretted6(Pick(
+                )),
+                /*[98]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -844,8 +844,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [98]
-                Fretted6(Pick(
+                )),
+                /*[99]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -854,8 +854,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [99]
-                Fretted6(Pick(
+                )),
+                /*[100]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -864,8 +864,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [100]
-                Fretted6(Pick(
+                )),
+                /*[101]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -874,8 +874,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [101]
-                Fretted6(Pick(
+                )),
+                /*[102]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -884,8 +884,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [102]
-                Fretted6(Pick(
+                )),
+                /*[103]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -894,10 +894,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [103]
-                Mark("|"),// [104]
-                Mark("d:2"),// [105]
-                Fretted6(Pick(
+                )),
+                /*[104]*/ Mark("|"),
+                /*[105]*/ Mark("d:2"),
+                /*[106]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -906,8 +906,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [106]
-                Fretted6(Pick(
+                )),
+                /*[107]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -916,8 +916,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [107]
-                Fretted6(Pick(
+                )),
+                /*[108]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -926,8 +926,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [108]
-                Fretted6(Pick(
+                )),
+                /*[109]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -936,8 +936,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [109]
-                Fretted6(Pick(
+                )),
+                /*[110]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -946,8 +946,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [110]
-                Fretted6(Pick(
+                )),
+                /*[111]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -956,8 +956,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [111]
-                Fretted6(Pick(
+                )),
+                /*[112]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -966,8 +966,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [112]
-                Fretted6(Pick(
+                )),
+                /*[113]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -976,10 +976,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [113]
-                Mark("|"),// [114]
-                Mark("d:3"),// [115]
-                Fretted6(Pick(
+                )),
+                /*[114]*/ Mark("|"),
+                /*[115]*/ Mark("d:3"),
+                /*[116]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -988,8 +988,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [116]
-                Fretted6(Pick(
+                )),
+                /*[117]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -998,8 +998,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [117]
-                Fretted6(Pick(
+                )),
+                /*[118]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1008,8 +1008,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [118]
-                Fretted6(Pick(
+                )),
+                /*[119]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1018,8 +1018,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [119]
-                Fretted6(Pick(
+                )),
+                /*[120]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1028,8 +1028,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [120]
-                Fretted6(Pick(
+                )),
+                /*[121]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1038,8 +1038,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [121]
-                Fretted6(Pick(
+                )),
+                /*[122]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -1048,8 +1048,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [122]
-                Fretted6(Pick(
+                )),
+                /*[123]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1058,10 +1058,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [123]
-                Mark("|"),// [124]
-                Mark("d:4"),// [125]
-                Fretted6(Pick(
+                )),
+                /*[124]*/ Mark("|"),
+                /*[125]*/ Mark("d:4"),
+                /*[126]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -1070,8 +1070,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [126]
-                Fretted6(Pick(
+                )),
+                /*[127]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1080,8 +1080,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [127]
-                Fretted6(Pick(
+                )),
+                /*[128]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1090,8 +1090,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [128]
-                Fretted6(Pick(
+                )),
+                /*[129]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -1100,8 +1100,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [129]
-                Fretted6(Pick(
+                )),
+                /*[130]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1110,8 +1110,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [130]
-                Fretted6(Pick(
+                )),
+                /*[131]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1120,8 +1120,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [131]
-                Fretted6(Pick(
+                )),
+                /*[132]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1130,8 +1130,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [132]
-                Fretted6(Pick(
+                )),
+                /*[133]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1140,10 +1140,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [133]
-                Mark("|"),// [134]
-                Mark("d:5"),// [135]
-                Fretted6(Pick(
+                )),
+                /*[134]*/ Mark("|"),
+                /*[135]*/ Mark("d:5"),
+                /*[136]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1152,8 +1152,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [136]
-                Fretted6(Pick(
+                )),
+                /*[137]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1162,8 +1162,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [137]
-                Fretted6(Pick(
+                )),
+                /*[138]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1172,8 +1172,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [138]
-                Fretted6(Pick(
+                )),
+                /*[139]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1182,8 +1182,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [139]
-                Fretted6(Pick(
+                )),
+                /*[140]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1192,8 +1192,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [140]
-                Fretted6(Pick(
+                )),
+                /*[141]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1202,8 +1202,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [141]
-                Fretted6(Pick(
+                )),
+                /*[142]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1212,8 +1212,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [142]
-                Fretted6(Pick(
+                )),
+                /*[143]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1222,10 +1222,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [143]
-                Mark("|"),// [144]
-                Mark("d:6"),// [145]
-                Fretted6(Pick(
+                )),
+                /*[144]*/ Mark("|"),
+                /*[145]*/ Mark("d:6"),
+                /*[146]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1234,8 +1234,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [146]
-                Fretted6(Pick(
+                )),
+                /*[147]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1244,8 +1244,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [147]
-                Fretted6(Pick(
+                )),
+                /*[148]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1254,8 +1254,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [148]
-                Fretted6(Pick(
+                )),
+                /*[149]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1264,8 +1264,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [149]
-                Fretted6(Pick(
+                )),
+                /*[150]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1274,8 +1274,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [150]
-                Fretted6(Pick(
+                )),
+                /*[151]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1284,8 +1284,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [151]
-                Fretted6(Pick(
+                )),
+                /*[152]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1294,8 +1294,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [152]
-                Fretted6(Pick(
+                )),
+                /*[153]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1304,10 +1304,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [153]
-                Mark("|"),// [154]
-                Mark("e:1"),// [155]
-                Fretted6(Pick(
+                )),
+                /*[154]*/ Mark("|"),
+                /*[155]*/ Mark("e:1"),
+                /*[156]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1316,8 +1316,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [156]
-                Fretted6(Pick(
+                )),
+                /*[157]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1326,8 +1326,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [157]
-                Fretted6(Pick(
+                )),
+                /*[158]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1336,8 +1336,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [158]
-                Fretted6(Pick(
+                )),
+                /*[159]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1346,8 +1346,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [159]
-                Fretted6(Pick(
+                )),
+                /*[160]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1356,8 +1356,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [160]
-                Fretted6(Pick(
+                )),
+                /*[161]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1366,10 +1366,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [161]
-                Mark("|"),// [162]
-                Mark("e:2"),// [163]
-                Fretted6(Pick(
+                )),
+                /*[162]*/ Mark("|"),
+                /*[163]*/ Mark("e:2"),
+                /*[164]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1378,8 +1378,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [164]
-                Fretted6(Pick(
+                )),
+                /*[165]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1388,8 +1388,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [165]
-                Fretted6(Pick(
+                )),
+                /*[166]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1398,8 +1398,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [166]
-                Fretted6(Pick(
+                )),
+                /*[167]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1408,8 +1408,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [167]
-                Fretted6(Pick(
+                )),
+                /*[168]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1418,8 +1418,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [168]
-                Fretted6(Pick(
+                )),
+                /*[169]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1428,10 +1428,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [169]
-                Mark("|"),// [170]
-                Mark("e:3"),// [171]
-                Fretted6(Pick(
+                )),
+                /*[170]*/ Mark("|"),
+                /*[171]*/ Mark("e:3"),
+                /*[172]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1440,8 +1440,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [172]
-                Fretted6(Pick(
+                )),
+                /*[173]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1450,8 +1450,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [173]
-                Fretted6(Pick(
+                )),
+                /*[174]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1460,8 +1460,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [174]
-                Fretted6(Pick(
+                )),
+                /*[175]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1470,8 +1470,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [175]
-                Fretted6(Pick(
+                )),
+                /*[176]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1480,8 +1480,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [176]
-                Fretted6(Pick(
+                )),
+                /*[177]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -1490,10 +1490,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [177]
-                Mark("|"),// [178]
-                Mark("e:4"),// [179]
-                Fretted6(Pick(
+                )),
+                /*[178]*/ Mark("|"),
+                /*[179]*/ Mark("e:4"),
+                /*[180]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -1502,8 +1502,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [180]
-                Fretted6(Pick(
+                )),
+                /*[181]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1512,8 +1512,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [181]
-                Fretted6(Pick(
+                )),
+                /*[182]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1522,8 +1522,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [182]
-                Fretted6(Pick(
+                )),
+                /*[183]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -1532,8 +1532,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [183]
-                Fretted6(Pick(
+                )),
+                /*[184]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1542,8 +1542,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [184]
-                Fretted6(Pick(
+                )),
+                /*[185]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1552,10 +1552,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [185]
-                Mark("|"),// [186]
-                Mark("e:5"),// [187]
-                Fretted6(Pick(
+                )),
+                /*[186]*/ Mark("|"),
+                /*[187]*/ Mark("e:5"),
+                /*[188]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -1564,8 +1564,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [188]
-                Fretted6(Pick(
+                )),
+                /*[189]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1574,8 +1574,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [189]
-                Fretted6(Pick(
+                )),
+                /*[190]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1584,8 +1584,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [190]
-                Fretted6(Pick(
+                )),
+                /*[191]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -1594,8 +1594,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [191]
-                Fretted6(Pick(
+                )),
+                /*[192]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1604,8 +1604,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [192]
-                Fretted6(Pick(
+                )),
+                /*[193]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1614,10 +1614,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [193]
-                Mark("|"),// [194]
-                Mark("e:6"),// [195]
-                Fretted6(Pick(
+                )),
+                /*[194]*/ Mark("|"),
+                /*[195]*/ Mark("e:6"),
+                /*[196]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -1626,8 +1626,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [196]
-                Fretted6(Pick(
+                )),
+                /*[197]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1636,8 +1636,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [197]
-                Fretted6(Pick(
+                )),
+                /*[198]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1646,8 +1646,8 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [198]
-                Fretted6(Pick(
+                )),
+                /*[199]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -1656,8 +1656,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [199]
-                Fretted6(Pick(
+                )),
+                /*[200]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1666,8 +1666,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [200]
-                Fretted6(Pick(
+                )),
+                /*[201]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1676,10 +1676,10 @@
                         pick_direction: None,
                     )),
                     Simple(Quarter),
-                )),// [201]
-                Mark("|"),// [202]
-                Mark("b1:1"),// [203]
-                Fretted6(Pick(
+                )),
+                /*[202]*/ Mark("|"),
+                /*[203]*/ Mark("b1:1"),
+                /*[204]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1688,8 +1688,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [204]
-                Fretted6(Pick(
+                )),
+                /*[205]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1698,8 +1698,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [205]
-                Fretted6(Pick(
+                )),
+                /*[206]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1708,274 +1708,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [206]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(2),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [207]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [208]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(4),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [209]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [210]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(5),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [211]
-                Mark("|"),// [212]
-                Mark("b1:2"),// [213]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [214]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(7),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [215]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [216]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(9),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [217]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [218]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(11),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [219]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [220]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(12),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [221]
-                Mark("|"),// [222]
-                Mark("b1:3"),// [223]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [224]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(12),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [225]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [226]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(11),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [227]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [228]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(9),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [229]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [230]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(7),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [231]
-                Mark("|"),// [232]
-                Mark("b1:4"),// [233]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [234]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(5),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [235]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [236]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(4),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [237]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [238]
-                Fretted6(Pick(
+                )),
+                /*[207]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -1984,8 +1718,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [239]
-                Fretted6(Pick(
+                )),
+                /*[208]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -1994,60 +1728,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [240]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [241]
-                Mark("|"),// [242]
-                Mark("b2:1"),// [243]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [244]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [245]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(2),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [246]
-                Fretted6(Pick(
-                    Single((
-                        string: 3,
-                        fret: Some(0),
-                        fret_finger: None,
-                        pick_finger: None,
-                        pick_direction: None,
-                    )),
-                    Simple(Eighth),
-                )),// [247]
-                Fretted6(Pick(
+                )),
+                /*[209]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2056,8 +1738,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [248]
-                Fretted6(Pick(
+                )),
+                /*[210]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2066,8 +1748,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [249]
-                Fretted6(Pick(
+                )),
+                /*[211]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2076,8 +1758,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [250]
-                Fretted6(Pick(
+                )),
+                /*[212]*/ Mark("|"),
+                /*[213]*/ Mark("b1:2"),
+                /*[214]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2086,10 +1770,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [251]
-                Mark("|"),// [252]
-                Mark("b2:2"),// [253]
-                Fretted6(Pick(
+                )),
+                /*[215]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2098,8 +1780,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [254]
-                Fretted6(Pick(
+                )),
+                /*[216]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2108,8 +1790,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [255]
-                Fretted6(Pick(
+                )),
+                /*[217]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2118,8 +1800,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [256]
-                Fretted6(Pick(
+                )),
+                /*[218]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2128,8 +1810,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [257]
-                Fretted6(Pick(
+                )),
+                /*[219]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2138,8 +1820,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [258]
-                Fretted6(Pick(
+                )),
+                /*[220]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2148,8 +1830,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [259]
-                Fretted6(Pick(
+                )),
+                /*[221]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2158,8 +1840,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [260]
-                Fretted6(Pick(
+                )),
+                /*[222]*/ Mark("|"),
+                /*[223]*/ Mark("b1:3"),
+                /*[224]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2168,10 +1852,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [261]
-                Mark("|"),// [262]
-                Mark("b2:3"),// [263]
-                Fretted6(Pick(
+                )),
+                /*[225]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2180,8 +1862,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [264]
-                Fretted6(Pick(
+                )),
+                /*[226]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2190,8 +1872,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [265]
-                Fretted6(Pick(
+                )),
+                /*[227]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2200,8 +1882,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [266]
-                Fretted6(Pick(
+                )),
+                /*[228]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2210,8 +1892,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [267]
-                Fretted6(Pick(
+                )),
+                /*[229]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2220,8 +1902,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [268]
-                Fretted6(Pick(
+                )),
+                /*[230]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2230,8 +1912,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [269]
-                Fretted6(Pick(
+                )),
+                /*[231]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2240,8 +1922,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [270]
-                Fretted6(Pick(
+                )),
+                /*[232]*/ Mark("|"),
+                /*[233]*/ Mark("b1:4"),
+                /*[234]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2250,10 +1934,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [271]
-                Mark("|"),// [272]
-                Mark("b2:4"),// [273]
-                Fretted6(Pick(
+                )),
+                /*[235]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2262,8 +1944,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [274]
-                Fretted6(Pick(
+                )),
+                /*[236]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2272,8 +1954,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [275]
-                Fretted6(Pick(
+                )),
+                /*[237]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2282,8 +1964,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [276]
-                Fretted6(Pick(
+                )),
+                /*[238]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2292,8 +1974,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [277]
-                Fretted6(Pick(
+                )),
+                /*[239]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2302,8 +1984,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [278]
-                Fretted6(Pick(
+                )),
+                /*[240]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2312,8 +1994,8 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [279]
-                Fretted6(Pick(
+                )),
+                /*[241]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2322,8 +2004,10 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [280]
-                Fretted6(Pick(
+                )),
+                /*[242]*/ Mark("|"),
+                /*[243]*/ Mark("b2:1"),
+                /*[244]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2332,10 +2016,326 @@
                         pick_direction: None,
                     )),
                     Simple(Eighth),
-                )),// [281]
-                Mark("|"),// [282]
-                Mark("b3:1"),// [283]
-                Fretted6(Pick(
+                )),
+                /*[245]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[246]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(2),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[247]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[248]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(4),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[249]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[250]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(5),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[251]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[252]*/ Mark("|"),
+                /*[253]*/ Mark("b2:2"),
+                /*[254]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(7),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[255]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[256]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(9),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[257]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[258]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(11),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[259]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[260]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(12),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[261]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[262]*/ Mark("|"),
+                /*[263]*/ Mark("b2:3"),
+                /*[264]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(12),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[265]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[266]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(11),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[267]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[268]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(9),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[269]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[270]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(7),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[271]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[272]*/ Mark("|"),
+                /*[273]*/ Mark("b2:4"),
+                /*[274]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(5),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[275]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[276]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(4),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[277]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[278]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(2),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[279]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[280]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[281]*/ Fretted6(Pick(
+                    Single((
+                        string: 3,
+                        fret: Some(0),
+                        fret_finger: None,
+                        pick_finger: None,
+                        pick_direction: None,
+                    )),
+                    Simple(Eighth),
+                )),
+                /*[282]*/ Mark("|"),
+                /*[283]*/ Mark("b3:1"),
+                /*[284]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2344,8 +2344,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [284]
-                Fretted6(Pick(
+                )),
+                /*[285]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2354,8 +2354,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [285]
-                Fretted6(Pick(
+                )),
+                /*[286]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2364,8 +2364,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [286]
-                Fretted6(Pick(
+                )),
+                /*[287]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2374,8 +2374,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [287]
-                Fretted6(Pick(
+                )),
+                /*[288]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2384,8 +2384,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [288]
-                Fretted6(Pick(
+                )),
+                /*[289]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2394,8 +2394,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [289]
-                Fretted6(Pick(
+                )),
+                /*[290]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2404,8 +2404,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [290]
-                Fretted6(Pick(
+                )),
+                /*[291]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2414,10 +2414,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [291]
-                Mark("|"),// [292]
-                Mark("b3:2"),// [293]
-                Fretted6(Pick(
+                )),
+                /*[292]*/ Mark("|"),
+                /*[293]*/ Mark("b3:2"),
+                /*[294]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2426,8 +2426,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [294]
-                Fretted6(Pick(
+                )),
+                /*[295]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2436,8 +2436,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [295]
-                Fretted6(Pick(
+                )),
+                /*[296]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2446,8 +2446,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [296]
-                Fretted6(Pick(
+                )),
+                /*[297]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2456,8 +2456,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [297]
-                Fretted6(Pick(
+                )),
+                /*[298]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2466,8 +2466,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [298]
-                Fretted6(Pick(
+                )),
+                /*[299]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2476,8 +2476,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [299]
-                Fretted6(Pick(
+                )),
+                /*[300]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2486,8 +2486,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [300]
-                Fretted6(Pick(
+                )),
+                /*[301]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2496,10 +2496,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [301]
-                Mark("|"),// [302]
-                Mark("b3:3"),// [303]
-                Fretted6(Pick(
+                )),
+                /*[302]*/ Mark("|"),
+                /*[303]*/ Mark("b3:3"),
+                /*[304]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2508,8 +2508,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [304]
-                Fretted6(Pick(
+                )),
+                /*[305]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2518,8 +2518,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [305]
-                Fretted6(Pick(
+                )),
+                /*[306]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2528,8 +2528,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [306]
-                Fretted6(Pick(
+                )),
+                /*[307]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2538,8 +2538,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [307]
-                Fretted6(Pick(
+                )),
+                /*[308]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2548,8 +2548,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [308]
-                Fretted6(Pick(
+                )),
+                /*[309]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2558,8 +2558,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [309]
-                Fretted6(Pick(
+                )),
+                /*[310]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2568,8 +2568,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [310]
-                Fretted6(Pick(
+                )),
+                /*[311]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2578,10 +2578,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [311]
-                Mark("|"),// [312]
-                Mark("b3:4"),// [313]
-                Fretted6(Pick(
+                )),
+                /*[312]*/ Mark("|"),
+                /*[313]*/ Mark("b3:4"),
+                /*[314]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2590,8 +2590,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [314]
-                Fretted6(Pick(
+                )),
+                /*[315]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2600,8 +2600,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [315]
-                Fretted6(Pick(
+                )),
+                /*[316]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2610,8 +2610,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [316]
-                Fretted6(Pick(
+                )),
+                /*[317]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2620,8 +2620,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [317]
-                Fretted6(Pick(
+                )),
+                /*[318]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2630,8 +2630,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [318]
-                Fretted6(Pick(
+                )),
+                /*[319]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2640,8 +2640,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [319]
-                Fretted6(Pick(
+                )),
+                /*[320]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2650,8 +2650,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [320]
-                Fretted6(Pick(
+                )),
+                /*[321]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2660,10 +2660,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [321]
-                Mark("|"),// [322]
-                Mark("b4:1"),// [323]
-                Fretted6(Pick(
+                )),
+                /*[322]*/ Mark("|"),
+                /*[323]*/ Mark("b4:1"),
+                /*[324]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2672,8 +2672,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [324]
-                Fretted6(Pick(
+                )),
+                /*[325]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2682,8 +2682,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [325]
-                Fretted6(Pick(
+                )),
+                /*[326]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2692,8 +2692,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [326]
-                Fretted6(Pick(
+                )),
+                /*[327]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2702,8 +2702,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [327]
-                Fretted6(Pick(
+                )),
+                /*[328]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2712,8 +2712,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [328]
-                Fretted6(Pick(
+                )),
+                /*[329]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2722,8 +2722,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [329]
-                Fretted6(Pick(
+                )),
+                /*[330]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2732,8 +2732,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [330]
-                Fretted6(Pick(
+                )),
+                /*[331]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2742,10 +2742,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [331]
-                Mark("|"),// [332]
-                Mark("b4:2"),// [333]
-                Fretted6(Pick(
+                )),
+                /*[332]*/ Mark("|"),
+                /*[333]*/ Mark("b4:2"),
+                /*[334]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2754,8 +2754,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [334]
-                Fretted6(Pick(
+                )),
+                /*[335]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2764,8 +2764,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [335]
-                Fretted6(Pick(
+                )),
+                /*[336]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2774,8 +2774,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [336]
-                Fretted6(Pick(
+                )),
+                /*[337]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2784,8 +2784,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [337]
-                Fretted6(Pick(
+                )),
+                /*[338]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2794,8 +2794,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [338]
-                Fretted6(Pick(
+                )),
+                /*[339]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2804,8 +2804,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [339]
-                Fretted6(Pick(
+                )),
+                /*[340]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2814,8 +2814,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [340]
-                Fretted6(Pick(
+                )),
+                /*[341]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2824,10 +2824,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [341]
-                Mark("|"),// [342]
-                Mark("b4:3"),// [343]
-                Fretted6(Pick(
+                )),
+                /*[342]*/ Mark("|"),
+                /*[343]*/ Mark("b4:3"),
+                /*[344]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2836,8 +2836,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [344]
-                Fretted6(Pick(
+                )),
+                /*[345]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -2846,8 +2846,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [345]
-                Fretted6(Pick(
+                )),
+                /*[346]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2856,8 +2856,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [346]
-                Fretted6(Pick(
+                )),
+                /*[347]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -2866,8 +2866,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [347]
-                Fretted6(Pick(
+                )),
+                /*[348]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2876,8 +2876,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [348]
-                Fretted6(Pick(
+                )),
+                /*[349]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -2886,8 +2886,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [349]
-                Fretted6(Pick(
+                )),
+                /*[350]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2896,8 +2896,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [350]
-                Fretted6(Pick(
+                )),
+                /*[351]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -2906,10 +2906,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [351]
-                Mark("|"),// [352]
-                Mark("b4:4"),// [353]
-                Fretted6(Pick(
+                )),
+                /*[352]*/ Mark("|"),
+                /*[353]*/ Mark("b4:4"),
+                /*[354]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2918,8 +2918,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [354]
-                Fretted6(Pick(
+                )),
+                /*[355]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -2928,8 +2928,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [355]
-                Fretted6(Pick(
+                )),
+                /*[356]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2938,8 +2938,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [356]
-                Fretted6(Pick(
+                )),
+                /*[357]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -2948,8 +2948,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [357]
-                Fretted6(Pick(
+                )),
+                /*[358]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2958,8 +2958,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [358]
-                Fretted6(Pick(
+                )),
+                /*[359]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -2968,8 +2968,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [359]
-                Fretted6(Pick(
+                )),
+                /*[360]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2978,8 +2978,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [360]
-                Fretted6(Pick(
+                )),
+                /*[361]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -2988,10 +2988,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [361]
-                Mark("|"),// [362]
-                Mark("b5:1"),// [363]
-                Fretted6(Pick(
+                )),
+                /*[362]*/ Mark("|"),
+                /*[363]*/ Mark("b5:1"),
+                /*[364]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3000,8 +3000,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [364]
-                Fretted6(Pick(
+                )),
+                /*[365]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3010,8 +3010,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [365]
-                Fretted6(Pick(
+                )),
+                /*[366]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -3020,8 +3020,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [366]
-                Fretted6(Pick(
+                )),
+                /*[367]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3030,8 +3030,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [367]
-                Fretted6(Pick(
+                )),
+                /*[368]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -3040,8 +3040,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [368]
-                Fretted6(Pick(
+                )),
+                /*[369]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3050,8 +3050,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [369]
-                Fretted6(Pick(
+                )),
+                /*[370]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -3060,8 +3060,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [370]
-                Fretted6(Pick(
+                )),
+                /*[371]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3070,10 +3070,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [371]
-                Mark("|"),// [372]
-                Mark("b5:2"),// [373]
-                Fretted6(Pick(
+                )),
+                /*[372]*/ Mark("|"),
+                /*[373]*/ Mark("b5:2"),
+                /*[374]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -3082,8 +3082,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [374]
-                Fretted6(Pick(
+                )),
+                /*[375]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3092,8 +3092,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [375]
-                Fretted6(Pick(
+                )),
+                /*[376]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -3102,8 +3102,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [376]
-                Fretted6(Pick(
+                )),
+                /*[377]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3112,8 +3112,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [377]
-                Fretted6(Pick(
+                )),
+                /*[378]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -3122,8 +3122,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [378]
-                Fretted6(Pick(
+                )),
+                /*[379]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3132,8 +3132,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [379]
-                Fretted6(Pick(
+                )),
+                /*[380]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -3142,8 +3142,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [380]
-                Fretted6(Pick(
+                )),
+                /*[381]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3152,10 +3152,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [381]
-                Mark("|"),// [382]
-                Mark("b5:3"),// [383]
-                Fretted6(Pick(
+                )),
+                /*[382]*/ Mark("|"),
+                /*[383]*/ Mark("b5:3"),
+                /*[384]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(12),
@@ -3164,8 +3164,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [384]
-                Fretted6(Pick(
+                )),
+                /*[385]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3174,8 +3174,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [385]
-                Fretted6(Pick(
+                )),
+                /*[386]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(11),
@@ -3184,8 +3184,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [386]
-                Fretted6(Pick(
+                )),
+                /*[387]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3194,8 +3194,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [387]
-                Fretted6(Pick(
+                )),
+                /*[388]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(9),
@@ -3204,8 +3204,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [388]
-                Fretted6(Pick(
+                )),
+                /*[389]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3214,8 +3214,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [389]
-                Fretted6(Pick(
+                )),
+                /*[390]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(7),
@@ -3224,8 +3224,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [390]
-                Fretted6(Pick(
+                )),
+                /*[391]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3234,10 +3234,10 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [391]
-                Mark("|"),// [392]
-                Mark("b5:4"),// [393]
-                Fretted6(Pick(
+                )),
+                /*[392]*/ Mark("|"),
+                /*[393]*/ Mark("b5:4"),
+                /*[394]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(5),
@@ -3246,8 +3246,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [394]
-                Fretted6(Pick(
+                )),
+                /*[395]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3256,8 +3256,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [395]
-                Fretted6(Pick(
+                )),
+                /*[396]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(4),
@@ -3266,8 +3266,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [396]
-                Fretted6(Pick(
+                )),
+                /*[397]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3276,8 +3276,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [397]
-                Fretted6(Pick(
+                )),
+                /*[398]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(2),
@@ -3286,8 +3286,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [398]
-                Fretted6(Pick(
+                )),
+                /*[399]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3296,8 +3296,8 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [399]
-                Fretted6(Pick(
+                )),
+                /*[400]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3306,8 +3306,8 @@
                         pick_direction: None,
                     )),
                     DottedTriplet(Eighth),
-                )),// [400]
-                Fretted6(Pick(
+                )),
+                /*[401]*/ Fretted6(Pick(
                     Single((
                         string: 3,
                         fret: Some(0),
@@ -3316,37 +3316,37 @@
                         pick_direction: None,
                     )),
                     Triplet(Eighth),
-                )),// [401]
-                Mark("|"),
+                )),
+                /*[402]*/ Mark("|"),
             ],
         ),
     ],
     sections: [
-        (
+        /*[0]*/ (
             id: "a",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("a:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3354,28 +3354,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("a:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3385,32 +3385,32 @@
                     ],
                 ),
             ],
-        ),// [0]
-        (
+        ),
+        /*[1]*/ (
             id: "b",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3418,28 +3418,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3447,28 +3447,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3476,28 +3476,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3507,32 +3507,32 @@
                     ],
                 ),
             ],
-        ),// [1]
-        (
+        ),
+        /*[2]*/ (
             id: "c",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("c:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3540,28 +3540,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("c:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3569,28 +3569,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("c:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3600,32 +3600,32 @@
                     ],
                 ),
             ],
-        ),// [2]
-        (
+        ),
+        /*[3]*/ (
             id: "d",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3633,28 +3633,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3662,28 +3662,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3691,28 +3691,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3720,28 +3720,28 @@
                             ],
                         ),
                     ],
-                ),// [3]
-                (
+                ),
+                /*[4]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:5"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3749,28 +3749,28 @@
                             ],
                         ),
                     ],
-                ),// [4]
-                (
+                ),
+                /*[5]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("d:6"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3780,32 +3780,32 @@
                     ],
                 ),
             ],
-        ),// [3]
-        (
+        ),
+        /*[4]*/ (
             id: "e",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3813,28 +3813,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3842,28 +3842,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3871,28 +3871,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3900,28 +3900,28 @@
                             ],
                         ),
                     ],
-                ),// [3]
-                (
+                ),
+                /*[4]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:5"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3929,28 +3929,28 @@
                             ],
                         ),
                     ],
-                ),// [4]
-                (
+                ),
+                /*[5]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("e:6"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3960,32 +3960,32 @@
                     ],
                 ),
             ],
-        ),// [4]
-        (
+        ),
+        /*[5]*/ (
             id: "b1",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b1:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -3993,28 +3993,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b1:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4022,28 +4022,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b1:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4051,28 +4051,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b1:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4082,32 +4082,32 @@
                     ],
                 ),
             ],
-        ),// [5]
-        (
+        ),
+        /*[6]*/ (
             id: "b2",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b2:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4115,28 +4115,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b2:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4144,28 +4144,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b2:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4173,28 +4173,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b2:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4204,32 +4204,32 @@
                     ],
                 ),
             ],
-        ),// [6]
-        (
+        ),
+        /*[7]*/ (
             id: "b3",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b3:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4237,28 +4237,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b3:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4266,28 +4266,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b3:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4295,28 +4295,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b3:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4326,32 +4326,32 @@
                     ],
                 ),
             ],
-        ),// [7]
-        (
+        ),
+        /*[8]*/ (
             id: "b4",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b4:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4359,28 +4359,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b4:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4388,28 +4388,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b4:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4417,28 +4417,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b4:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4448,32 +4448,32 @@
                     ],
                 ),
             ],
-        ),// [8]
-        (
+        ),
+        /*[9]*/ (
             id: "b5",
             kind: Verse,
             bars: [
-                (
+                /*[0]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b5:1"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4481,28 +4481,28 @@
                             ],
                         ),
                     ],
-                ),// [0]
-                (
+                ),
+                /*[1]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b5:2"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4510,28 +4510,28 @@
                             ],
                         ),
                     ],
-                ),// [1]
-                (
+                ),
+                /*[2]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b5:3"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4539,28 +4539,28 @@
                             ],
                         ),
                     ],
-                ),// [2]
-                (
+                ),
+                /*[3]*/ (
                     layers: [
-                        (
+                        /*[0]*/ (
                             track: "chord",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
                                 ),
                             ],
-                        ),// [0]
-                        (
+                        ),
+                        /*[1]*/ (
                             track: "guitar",
                             slices: [
-                                (
+                                /*[0]*/ (
                                     begin: Mark("1"),
                                     end: Count(1),
                                     rounds: None,
-                                ),// [0]
-                                (
+                                ),
+                                /*[1]*/ (
                                     begin: Mark("b5:4"),
                                     end: Mark("|"),
                                     rounds: None,
@@ -4574,16 +4574,16 @@
     ],
     form: (
         sections: [
-            "a",// [0]
-            "b",// [1]
-            "c",// [2]
-            "d",// [3]
-            "e",// [4]
-            "b1",// [5]
-            "b2",// [6]
-            "b3",// [7]
-            "b4",// [8]
-            "b5",
+            /*[0]*/ "a",
+            /*[1]*/ "b",
+            /*[2]*/ "c",
+            /*[3]*/ "d",
+            /*[4]*/ "e",
+            /*[5]*/ "b1",
+            /*[6]*/ "b2",
+            /*[7]*/ "b3",
+            /*[8]*/ "b4",
+            /*[9]*/ "b5",
         ],
     ),
 )

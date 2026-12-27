@@ -197,7 +197,7 @@
                 )),
                 /*[30]*/ Core(Chord(
                     (
-                        root: Ti,
+                        root: Te,
                         intervals: Tetrad(
                             Major3nd,
                             Perfect5th,
