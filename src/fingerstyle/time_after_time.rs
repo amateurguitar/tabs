@@ -4,6 +4,8 @@ pub fn main() {
     print_tab(&new_tab());
 }
 
+// Time After Time - Cyndi Lauper (Fingerstyle)
+// Lang: Instrumental
 pub fn new_tab() -> Tab {
     tab! {
         "9472304e-5bfc-43fd-936a-83faf3b5c137"

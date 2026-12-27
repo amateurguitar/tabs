@@ -4,6 +4,8 @@ pub fn main() {
     print_tab(&new_tab());
 }
 
+// Canon in D - Johann Pachelbel
+// Lang: Instrumental
 pub fn new_tab() -> Tab {
     tab! {
         "481564a9-1f37-45d3-83f4-492f643fb8be"
