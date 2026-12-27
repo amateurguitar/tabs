@@ -6,6 +6,8 @@ pub mod beginner;
 
 pub fn main() {
     //songs
+    write_tab(&songs::imagine::new_tab(), "tabs/songs/imagine.ron");
+    write_tab(&songs::knockin_on_heavens_door::new_tab(), "tabs/songs/knockin_on_heavens_door.ron");
     write_tab(&songs::scarborough_fair::new_tab(), "tabs/songs/scarborough_fair.ron");
     write_tab(&songs::vincent::new_tab(), "tabs/songs/vincent.ron");
     //classical
