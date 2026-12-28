@@ -7,6 +7,7 @@ pub fn main() {
 // Imagine - John Lennon
 // Source: Obsidian Notes/Learnings/Guitar/Tabs/English/Imagine.md
 // Lang: EN
+// Status: playtest
 // Tags: classic, ballad, piano-pop
 // Tier 1: Merged Songbook (Intro + Verse x3 + Chorus x3 + Bridge x2 + Outro)
 pub fn new_tab() -> Tab {

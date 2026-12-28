@@ -7,6 +7,7 @@ pub fn main() {
 // Knockin' on Heaven's Door - Bob Dylan
 // Source: Obsidian Notes/Learnings/Guitar/Tabs/English/Knocking-on-Heaven's-Door.md
 // Lang: EN
+// Status: playtest
 // Tags: folk, rock, classic, campfire
 // Tier 1: Merged Songbook (Intro + Verse x2 + Chorus x2 + Outro)
 pub fn new_tab() -> Tab {

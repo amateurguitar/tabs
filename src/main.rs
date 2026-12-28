@@ -10,6 +10,7 @@ pub fn main() {
     write_tab(&songs::knockin_on_heavens_door::new_tab(), "tabs/songs/knockin_on_heavens_door.ron");
     write_tab(&songs::scarborough_fair::new_tab(), "tabs/songs/scarborough_fair.ron");
     write_tab(&songs::vincent::new_tab(), "tabs/songs/vincent.ron");
+    write_tab(&songs::wish_you_were_here::new_tab(), "tabs/songs/wish_you_were_here.ron");
     //classical
     write_tab(&classical::canon_in_d::new_tab(), "tabs/classical/canon_in_d.ron");
     //beginner
