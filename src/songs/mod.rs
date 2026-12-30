@@ -1,10 +1,13 @@
+pub mod angel;
 pub mod comfortably_numb;
+pub mod heal_the_world;
 pub mod imagine;
 pub mod knockin_on_heavens_door;
 pub mod piano_man;
 pub mod puff_the_magic_dragon;
 pub mod scarborough_fair;
 pub mod the_end_of_the_world;
+pub mod tiny_dancer;
 pub mod vincent;
 pub mod wake_me_up_when_september_ends;
 pub mod wish_you_were_here;
